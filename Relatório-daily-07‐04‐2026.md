@@ -27,7 +27,7 @@ Iniciando a programação das telas.
 
 ## Rebeca Gomes
 ### O que foi feito:
-Iniciando o roteiro de testes de software.
+Organização do repositório do github.
 
 ---
 
