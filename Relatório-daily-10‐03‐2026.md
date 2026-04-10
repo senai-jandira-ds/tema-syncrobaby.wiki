@@ -8,29 +8,26 @@
 ---
 
 ## João Victor
-### O que foi feito hoje:
-Iniciando a programação das telas.
-
----
-
-## Luana Mariana
-### O que foi feito hoje:
-Iniciando a modelagem conceitual do banco de dados.
-
----
-
-## Gabryel Fillipe
 ### O que foi feito:
-Iniciando a programação das telas.
+Foi desenvolvido o protótipo de baixa fidelidade.
+
+### O que vai ser feito:
+Finalizar o protótipo de baixa fidelidade.
 
 ---
 
 ## Rebeca Gomes
 ### O que foi feito:
-Iniciando o roteiro de testes de software.
+Foi desenvolvido o protótipo de baixa fidelidade.
+
+### O que vai ser feito:
+Finalizar o protótipo de baixa fidelidade.
 
 ---
 
-## Pedro Henrique
+## Gabryel Fillipe
 ### O que foi feito:
-Iniciando a modelagem conceitual do banco de dados.
+Foi desenvolvido o protótipo de baixa fidelidade.
+
+### O que vai ser feito:
+Finalizar o protótipo de baixa fidelidade.
