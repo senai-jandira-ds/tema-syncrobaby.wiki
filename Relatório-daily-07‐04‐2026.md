@@ -7,5 +7,30 @@
 
 ---
 
+## João Victor
+### O que foi feito hoje:
+Iniciando a programação das telas.
+
+---
+
+## Luana Mariana
+### O que foi feito hoje:
+Iniciando a modelagem conceitual do banco de dados.
+
+---
+
+## Gabryel Fillipe
 ### O que foi feito:
-Finalizando as atividades anteriores e apresentando o protótipo de alta fidelidade aos professores.
+Iniciando a programação das telas.
+
+---
+
+## Rebeca Gomes
+### O que foi feito:
+Iniciando o roteiro de testes de software.
+
+---
+
+## Pedro Henrique
+### O que foi feito:
+Iniciando a modelagem conceitual do banco de dados.
