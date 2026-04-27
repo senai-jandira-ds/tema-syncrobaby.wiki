@@ -14,7 +14,7 @@
 Iniciei os protótipos de alta fidelidade em desktop.
 
 ### Próximos passos:
-Finalizar os protótipos e iniciar o desenvolvimento do front-end das telas.
+Finalizar os protótipos e iniciar o desenvolvimento das telas estáticas do front-end.
 
 ### Impedimentos:
 Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
@@ -28,7 +28,7 @@ Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que e
 Documentei os requisitos funcionais do projeto.
 
 ### Próximos passos:
-Finalizar os requisitos funcionais e iniciar os não funcionais.
+Finalizar os requisitos funcionais e iniciar o desenvolvimento das telas estáticas do front-end.
 
 ### Impedimentos:
 Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
@@ -42,7 +42,7 @@ Aguardando a finalização do protótipo de alta fidelidade para confirmar os fl
 Documentei os requisitos funcionais do projeto.
 
 ### Próximos passos:
-Finalizar os requisitos funcionais e iniciar os não funcionais.
+Finalizar os requisitos funcionais e iniciar o modelo conceitual do banco de dados.
 
 ### Impedimentos:
 Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
@@ -53,13 +53,13 @@ Aguardando a finalização do protótipo de alta fidelidade para confirmar os fl
 
 ## Pedro Henrique
 ### O que fiz:
-Documentei os requisitos funcionais do projeto.
+Documentei a TAP do projeto.
 
 ### Próximos passos:
-Finalizar os requisitos funcionais e iniciar os não funcionais.
+Finalizar a TAP e iniciar os requisitos não funcionais.
 
 ### Impedimentos:
-Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
+Nenhum no momento. Sigo conforme o cronograma planejado.
 
 
 ***
