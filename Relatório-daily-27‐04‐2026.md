@@ -5,32 +5,72 @@
  - [Pedro Henrique](https://github.com/ghpedro16)
  - [Rebeca Gomes](https://github.com/rebeca0605)
 
----
-
-## João Victor
-### O que foi feito hoje:
-Programação das telas.
 
 ---
 
-## Luana Mariana
-### O que foi feito hoje:
-Revisão do modelo lógico e inicio dos scripts do banco de dados.
-
----
 
 ## Gabryel Fillipe
-### O que foi feito:
-Programação das telas.
+### O que fiz:
+Iniciei o desenvolvimento das telas no front-end com responsividade.
 
----
+### Próximos passos:
+Finalizar as telas do front-end.
 
-## Rebeca Gomes
-### O que foi feito:
-Finalizando diagrama de gantt e iniciando roteiro de testes.
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
 
----
+
+***
+
+
+## João Victor
+### O que fiz:
+Iniciei o desenvolvimento das telas no front-end com responsividade.
+
+### Próximos passos:
+Finalizar as telas do front-end.
+
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
+
+
+***
+
+
+## Luana Mariana
+### O que fiz:
+Finalizei a modelagem lógica do banco de dados e iniciei os scripts do banco de dados.
+
+### Próximos passos:
+Finalizar os scripts do banco de dados.
+
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
+
+
+***
+
 
 ## Pedro Henrique
-### O que foi feito:
-Iniciando o desenvolvimento da api.
+### O que fiz:
+Iniciei o desenvolvimento da api.
+
+### Próximos passos:
+Finalizar o desenvolvimento da api.
+
+### Impedimentos:
+Dependo dos scripts para iniciar as tabelas mais complexas.
+
+
+***
+
+
+## Rebeca Gomes
+### O que fiz:
+Iniciei o diagrama de gantt.
+
+### Próximos passos:
+Finalizar o diagrama de gantt e iniciar o roteiro de testes.
+
+### Impedimentos:
+Preciso coletar as estimativas de tempo reais de todos os membros para montar o diagrama de Gantt. Sem isso, o cronograma será apenas uma suposição e não uma ferramenta de controle.
