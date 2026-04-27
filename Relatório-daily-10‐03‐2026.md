@@ -7,27 +7,18 @@
 
 ---
 
-## João Victor
-### O que foi feito:
-Foi desenvolvido o protótipo de baixa fidelidade.
+### O que fiz:
+Foi iniciado o desenvolvimento do protótipo de baixa fidelidade
 
-### O que vai ser feito:
-Finalizar o protótipo de baixa fidelidade.
+***
 
----
 
-## Rebeca Gomes
-### O que foi feito:
-Foi desenvolvido o protótipo de baixa fidelidade.
+### Próximos passos:
+Finalizar os protótipos de baixa fidelidade e apresentar aos professores.
 
-### O que vai ser feito:
-Finalizar o protótipo de baixa fidelidade.
 
----
+***
 
-## Gabryel Fillipe
-### O que foi feito:
-Foi desenvolvido o protótipo de baixa fidelidade.
 
-### O que vai ser feito:
-Finalizar o protótipo de baixa fidelidade.
+### Impedimento:
+Possível rejeição do protótipo, resultando em um atraso no cronograma e não temos um guia de estilos definido (cores, fontes, espaçamentos).
