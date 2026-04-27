@@ -7,14 +7,14 @@
 
 ---
 
-### O que foi feito:
+### O que fiz:
 Todos os participantes apresentaram o protótipo de baixa fidelidade.
 
 
 ***
 
 
-### O que vai ser feito:
+### Próximos passos:
 Iniciar o protótipo de alta fidelidade.
 
 
