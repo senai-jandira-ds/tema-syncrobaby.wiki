@@ -27,10 +27,10 @@ Programação das telas.
 
 ## Rebeca Gomes
 ### O que foi feito:
-Organização do repositório do github.
+Não estava presente.
 
 ---
 
 ## Pedro Henrique
 ### O que foi feito:
-Iniciando cruds básicos de tabelas prontas do banco de dados.
+Modelagem lógica do banco de dados.
