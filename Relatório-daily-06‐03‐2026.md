@@ -22,4 +22,4 @@ Será feito o protótipo de baixa fidelidade da aplicação mobile.
 
 
 ### Impedimentos:
-Possível rejeição do tema, atrasando o cronograma do projeto.
+Aguardando aprovação do tema pelo professor para iniciar o próximo passo.
