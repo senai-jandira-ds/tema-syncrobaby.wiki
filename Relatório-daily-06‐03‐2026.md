@@ -7,8 +7,19 @@
 
 ---
 
-### O que foi feito:
+### O que fiz:
 Foi apresentado os slides com o tema do nosso projeto.
 
-### O que vai ser feito:
+
+***
+
+
+### Próximos passos:
 Será feito o protótipo de baixa fidelidade da aplicação mobile.
+
+
+***
+
+
+### Impedimentos:
+Possível rejeição dos protótipos, atrasando o cronograma do projeto.
