@@ -7,5 +7,19 @@
 
 ---
 
-### O que foi feito:
+### O que fiz:
 Finalizando as atividades anteriores e apresentando o protótipo de alta fidelidade aos professores.
+
+
+***
+
+
+### Próximos passos:
+Iniciar as modelagens do banco, diagrama de gantt e desenvolvimento das telas estáticas do front-end.
+
+
+***
+
+
+### Impedimentos:
+Aguardando a aprovação formal dos professores sobre a apresentação do protótipo de alta fidelidade para garantir que não haverá mudanças estruturais antes de iniciarmos o front-end.
