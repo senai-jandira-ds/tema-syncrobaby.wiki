@@ -5,32 +5,72 @@
  - [Pedro Henrique](https://github.com/ghpedro16)
  - [Rebeca Gomes](https://github.com/rebeca0605)
 
----
-
-## João Victor
-### O que foi feito:
-Documentando os requisitos funcionais do projeto.
 
 ---
 
-## Luana Mariana
-### O que foi feito:
-Documentando os requisitos funcionais do projeto.
-
----
 
 ## Gabryel Fillipe
-### O que foi feito:
-Iniciando o protótipo de alta fidelidade.
+### O que fiz:
+Desenvolvendo os protótipos de alta fidelidade em desktop.
 
----
+### Próximos passos:
+Finalizar os protótipos e iniciar o diagrama de gantt.
 
-## Rebeca Gomes
-### O que foi feito:
-Iniciando o protótipo de alta fidelidade.
+### Impedimentos:
+Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
 
----
+
+***
+
+
+## João Victor
+### O que fiz:
+Documentei os requisitos funcionais do projeto.
+
+### Próximos passos:
+Finalizar os requisitos funcionais e iniciar os não funcionais.
+
+### Impedimentos:
+Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
+
+
+***
+
+
+## Luana Mariana
+### O que fiz:
+Documentei os requisitos funcionais do projeto.
+
+### Próximos passos:
+Finalizar os requisitos funcionais e iniciar os não funcionais.
+
+### Impedimentos:
+Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
+
+
+***
+
 
 ## Pedro Henrique
-### O que foi feito:
-Foi finalizado a TAP do projeto.
+### O que fiz:
+Documentei os requisitos funcionais do projeto.
+
+### Próximos passos:
+Finalizar os requisitos funcionais e iniciar os não funcionais.
+
+### Impedimentos:
+Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
+
+
+***
+
+
+## Rebeca Gomes
+### O que fiz:
+Iniciei os protótipos de alta fidelidade em mobile e tablet.
+
+### Próximos passos:
+Finalizar os protótipos e iniciar o diagrama de gantt.
+
+### Impedimentos:
+Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
