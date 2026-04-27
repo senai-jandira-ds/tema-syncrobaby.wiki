@@ -8,7 +8,11 @@
 ---
 
 ### O que foi feito:
-Todos os participantes, exceto o Gabryel, apresentaram o protótipo de baixa fidelidade.
+Todos os participantes apresentaram o protótipo de baixa fidelidade.
+
+
+***
+
 
 ### O que vai ser feito:
 Iniciar o protótipo de alta fidelidade.
