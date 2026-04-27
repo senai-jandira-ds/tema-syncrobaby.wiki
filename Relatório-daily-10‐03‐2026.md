@@ -21,4 +21,4 @@ Finalizar os protótipos de baixa fidelidade e apresentar aos professores.
 
 
 ### Impedimento:
-Possível rejeição do protótipo, resultando em um atraso no cronograma e não temos um guia de estilos definido (cores, fontes, espaçamentos).
+Aguardando aprovação dos protótipos pelo professor para iniciar o desenvolvimento e não temos um guia de estilos definido (fluxo, quantidade e estilos das telas).
