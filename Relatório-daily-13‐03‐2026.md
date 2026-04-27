@@ -16,3 +16,9 @@ Todos os participantes apresentaram o protótipo de baixa fidelidade.
 
 ### O que vai ser feito:
 Iniciar o protótipo de alta fidelidade.
+
+
+***
+
+### Impedimentos:
+Aguardando aprovação do protótipo pelo professor e não temos um guia de estilos definido (cores, fontes, espaçamentos).
