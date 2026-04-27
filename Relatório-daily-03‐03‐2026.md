@@ -7,8 +7,19 @@
 
 ---
 
-### O que foi feito:
+### O que fiz:
 Foi discutido entre todos os integrantes qual seria o tema do nosso projeto.
 
-### O que vai ser feito:
+
+***
+
+
+### Próximos passos:
 Será feito os slide para a apresentação dos slides no dia 06.
+
+
+***
+
+
+### Impedimento:
+Possível rejeição do tema, resultando em um atraso no cronograma.
