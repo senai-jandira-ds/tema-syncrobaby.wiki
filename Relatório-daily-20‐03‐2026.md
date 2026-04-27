@@ -11,13 +11,13 @@
 
 ## Gabryel Fillipe
 ### O que fiz:
-Desenvolvendo os protótipos de alta fidelidade em desktop.
+Iniciei os protótipos de alta fidelidade em desktop.
 
 ### Próximos passos:
-Finalizar os protótipos e iniciar o diagrama de gantt.
+Finalizar os protótipos e iniciar o desenvolvimento do front-end das telas.
 
 ### Impedimentos:
-Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
+Recebi novas solicitações de alteração no design que não estavam no plano original, e isso impacta diretamente o prazo de conclusão da alta fidelidade.
 
 
 ***
@@ -53,14 +53,13 @@ Aguardando a finalização do protótipo de alta fidelidade para confirmar os fl
 
 ## Pedro Henrique
 ### O que fiz:
-Documentei os requisitos funcionais do projeto.
+Finalizei a TAP do projeto.
 
 ### Próximos passos:
-Finalizar os requisitos funcionais e iniciar os não funcionais.
+Iniciar os requisitos não funcionais.
 
 ### Impedimentos:
-Aguardando a finalização do protótipo de alta fidelidade para confirmar os fluxos de navegação e escrever os requisitos funcionais correspondentes.
-
+Nenhum no momento. Sigo conforme o cronograma planejado.
 
 ***
 
@@ -73,4 +72,4 @@ Iniciei os protótipos de alta fidelidade em mobile e tablet.
 Finalizar os protótipos e iniciar o diagrama de gantt.
 
 ### Impedimentos:
-Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
+Recebi novas solicitações de alteração no design que não estavam no plano original, e isso impacta diretamente o prazo de conclusão da alta fidelidade.
