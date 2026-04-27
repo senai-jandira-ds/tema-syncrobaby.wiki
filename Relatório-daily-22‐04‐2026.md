@@ -5,32 +5,58 @@
  - [Pedro Henrique](https://github.com/ghpedro16)
  - [Rebeca Gomes](https://github.com/rebeca0605)
 
----
-
-## João Victor
-### O que foi feito hoje:
-Programação das telas.
 
 ---
 
-## Luana Mariana
-### O que foi feito hoje:
-Modelagem lógica do banco de dados.
-
----
 
 ## Gabryel Fillipe
-### O que foi feito:
-Programação das telas.
+### O que fiz:
+Iniciei o desenvolvimento das telas no front-end com responsividade.
 
----
+### Próximos passos:
+Finalizar as telas do front-end.
 
-## Rebeca Gomes
-### O que foi feito:
-Não estava presente.
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
 
----
+
+***
+
+
+## João Victor
+### O que fiz:
+Iniciei o desenvolvimento das telas no front-end com responsividade.
+
+### Próximos passos:
+Finalizar as telas do front-end.
+
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
+
+
+***
+
+
+## Luana Mariana
+### O que fiz:
+Iniciei a modelagem lógica do banco de dados.
+
+### Próximos passos:
+Finalizar o modelo lógico e iniciar os scripts do banco de dados.
+
+### Impedimentos:
+O modelo lógico está ficando complexo e preciso de uma revisão com o time para garantir que iremos finalizar todas as demandas a tempo.
+
+
+***
+
 
 ## Pedro Henrique
-### O que foi feito:
-Modelagem lógica do banco de dados.
+### O que fiz:
+Iniciei a modelagem lógica do banco de dados.
+
+### Próximos passos:
+Finalizar o modelo lógico e iniciar os scripts do banco de dados.
+
+### Impedimentos:
+O modelo lógico está ficando complexo e preciso de uma revisão com o time para garantir que iremos finalizar todas as demandas a tempo.
