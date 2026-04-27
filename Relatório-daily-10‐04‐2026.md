@@ -9,19 +9,19 @@
 
 ## João Victor
 ### O que foi feito hoje:
-Iniciando a programação das telas.
+Programação das telas.
 
 ---
 
 ## Luana Mariana
 ### O que foi feito hoje:
-Iniciando a modelagem conceitual do banco de dados.
+Modelagem conceitual do banco de dados.
 
 ---
 
 ## Gabryel Fillipe
 ### O que foi feito:
-Iniciando a programação das telas.
+Programação das telas.
 
 ---
 
@@ -33,4 +33,4 @@ Organização do repositório do github.
 
 ## Pedro Henrique
 ### O que foi feito:
-Iniciando a modelagem conceitual do banco de dados.
+Modelagem conceitual do banco de dados.
