@@ -11,10 +11,10 @@
 
 ## Gabryel Fillipe
 ### O que fiz:
-Iniciei os protótipos de alta fidelidade em mobile e tablet.
+Iniciei os protótipos de alta fidelidade em desktop.
 
 ### Próximos passos:
-Finalizar os protótipos e iniciar o diagrama de gantt.
+Finalizar os protótipos e iniciar o desenvolvimento do front-end das telas.
 
 ### Impedimentos:
 Estamos com dificuldade de consenso na identidade visual (cores/fontes), o que está travando o início da alta fidelidade.
