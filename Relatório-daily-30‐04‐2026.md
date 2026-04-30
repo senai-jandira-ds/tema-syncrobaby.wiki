@@ -39,7 +39,7 @@ Nenhum no momento. Sigo conforme o cronograma planejado.
 
 ## Luana Mariana
 ### O que fiz:
-Finalizei a modelagem lógica do banco de dados e iniciei os scripts do banco de dados.
+Prossegui o desenvolvimento dos scripts do banco de dados.
 
 ### Próximos passos:
 Finalizar os scripts do banco de dados.
