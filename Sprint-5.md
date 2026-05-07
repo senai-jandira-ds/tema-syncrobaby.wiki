@@ -4,9 +4,8 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 ## Cronograma de entregas -  Sprint 5
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
+> 18/05/2026 | Telas com responsividade | Entrega final das interfaces de alta fidelidade com HTML e Tailwind. |
 > 19/05/2026 | Desenvolvimento da API | Finalização das rotas complexas. |
-> 20/05/2026 | Telas com responsividade | Entrega final das interfaces de alta fidelidade com HTML e Tailwind. |
-> 26/05/2026 | Mobile | Refinamento da experiência mobile nativa/web e testes de usabilidade. |
 > 29/05/2026 | Integração com a API | Conectar as telas desenvolvidas em Tailwind com o Back-end, garantindo que a experiência seja fluida, especialmente em dispositivos móveis. |
 
 
