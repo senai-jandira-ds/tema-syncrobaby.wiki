@@ -30,7 +30,9 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 
 
 ### 3. Mobile
-
+- Codificação de Telas: Finalizar a implementação do código para as versões de smartphones, garantindo que a hierarquia visual esteja otimizada para o uso com uma única mão.
+- Interatividade e Micro-interações: Implementar efeitos visuais de feedback, como estados de botões ao serem pressionados (active states), transições de carregamento (skeletons) e animações leves de navegação.
+- Simulação de Fluxo Mobile: Configurar os links internos e a navegação (menus hambúrguer, barras inferiores ou botões de voltar) para que o usuário consiga percorrer toda a jornada da aplicação no dispositivo móvel.
 
 
 ### 4. Testes
