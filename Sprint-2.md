@@ -23,12 +23,12 @@ Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do 
 
 ### 2. Base das Telas
 - Configuração do Ambiente: Instalação do Tailwind.
-- Layout Base (Shell): Criar containers principais. 
+- Layout Base: Criar containers principais. 
 - Componentização Estática: Construir menus, cards e formulários.
 
 
 ### 3. Responsividade (Mobile-First)
-- Refatoração para Mobile: Garantir que o layout base (classes sem prefixo) atenda telas de celulares. 
+- Refatoração para Mobile: Garantir que o layout base atenda telas de celulares. 
 - Ajustes de Visibilidade: Ocultar elementos desnecessários em telas menores
 
 
