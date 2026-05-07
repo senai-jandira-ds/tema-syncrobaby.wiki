@@ -33,6 +33,6 @@ Objetivo da Sprint: Entregar os scripts do banco de dados completo, parte das te
 
 
 ### 4. Script do Banco
-- Criação do Schema (DDL): Escrever os scripts CREATE TABLE para gerar a estrutura física no banco de dados.
+- Criação do Schema: Escrever os scripts CREATE TABLE para gerar a estrutura física no banco de dados.
 - Implementação de Constraints: Configurar as chaves (FK) e regras para os dados não ficarem errados.
 - Scripts de Inserts: Criar comandos INSERT com dados de teste para validar a exibição nas telas.
