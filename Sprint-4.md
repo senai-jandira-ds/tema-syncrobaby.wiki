@@ -5,7 +5,7 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
-> 15/05/2026 | Desenvolvimento da API | Adaptação do layout e lógica de navegação para dispositivos móveis. |
+> 15/05/2026 | Mobile | Início do desenvolvimento das telas em mobile. |
 
 
 ***
@@ -20,6 +20,8 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 - Testes: Definir testes para entradas inválidas, como campos vazios ou formatos de dados incorretos.
 
 
-### 2. Desenvolvimento da API
-- Criação de Rotas: Programar os endereços da API conforme o Swagger.
-- Conexão com Banco: Ligar a API ao Banco de Dados para salvar e buscar informações.
+### 2. Mobile
+Estrutura de Visualização: Criar as versões das páginas principais focadas em telas pequenas.
+Componentes de Navegação: Desenvolver elementos específicos de mobile, como barras de navegação inferiores e botões de ação flutuantes.
+Adaptação de Formulários: Ajustar os campos de entrada de dados para que fiquem confortáveis de preencher em telas verticais.
+Primeiras Integrações: Garantir que as funções básicas (cliques e abertura de modais) já respondam corretamente ao comando de toque.
