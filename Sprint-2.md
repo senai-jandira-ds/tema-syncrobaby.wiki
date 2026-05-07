@@ -1,4 +1,4 @@
-Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do front-end estático responsivo para as principais funcionalidades.
+Objetivo da Sprint: Entregar a modelagem de dados completa.
 
 
 ## Cronograma de entregas -  Sprint 2
@@ -19,7 +19,7 @@ Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do 
 - Atributos Chave: Identificar as propriedades principais de cada entidade sem se preocupar com a tecnologia do banco. 
 
 
-### 4. Diagramação do Banco (Modelo Lógico)
+### 2. Diagramação do Banco (Modelo Lógico)
 - Mapeamento de Tabelas: Converter as entidades do dia 07 em tabelas físicas.
 - Definição de Tipos: Escolher os tipos de dados
 - Chaves e Restrições: Definir Primary Keys e Foreign Keys para garantir a integridade.
