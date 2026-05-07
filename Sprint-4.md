@@ -5,7 +5,7 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
-> 13/05/2026 | Telas | Início do desenvolvimento das telas em mobile. |
+> 15/05/2026 | Front-End responsivo | Finalização da interface estática. |
 > 15/05/2026 | Mobile | Início do desenvolvimento das telas em mobile. |
 
 
@@ -21,7 +21,13 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 - Testes: Definir testes para entradas inválidas, como campos vazios ou formatos de dados incorretos.
 
 
-### 2. Mobile
+### 2. Front-End responsivo
+- Codificação de Telas Principais: Desenvolver a estrutura estática das páginas.
+- Aplicação de Design Responsivo: Garantir que todos os elementos da interface se adaptem fluidamente a diferentes resoluções de desktop e tablets.
+- Navegação e Links: Implementar a navegação básica entre as telas estáticas para simular o fluxo do usuário.
+
+
+### 3. Mobile
 - Estrutura de Visualização: Criar as versões das páginas principais focadas em telas pequenas.
 - Componentes de Navegação: Desenvolver elementos específicos de mobile, como barras de navegação inferiores e botões de ação flutuantes.
 - Adaptação de Formulários: Ajustar os campos de entrada de dados para que fiquem confortáveis de preencher em telas verticais.
