@@ -5,8 +5,7 @@ Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do 
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 07/04/2026 | Modelagem Conceitual | Estrutura conceitual do banco de dados, com todas as entidades e relacionamentos. |
-> 10/04/2026 | Base de Telas (Desktop) | Implementação do HTML/CSS das telas principais com foco no layout estático. |
-> 14/04/2026 | Responsividade | Adaptação do layout para dispositivos móveis e tablets). |
+> 10/04/2026 e 14/04/2026 | Base de Telas com responsividade| Início das telas principais com foco no layout estático. |
 > 17/04/2026 | Modelagem Lógica | Estrutura lógica do banco de dados, com todas as tabelas e tabelas de relacionamentos. |
 
 
@@ -27,7 +26,7 @@ Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do 
 - Componentização Estática: Construir menus, cards e formulários.
 
 
-### 3. Responsividade (Mobile-First)
+### 3. Responsividade
 - Refatoração para Mobile: Garantir que o layout base atenda telas de celulares. 
 - Ajustes de Visibilidade: Ocultar elementos desnecessários em telas menores
 
