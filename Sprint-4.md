@@ -21,7 +21,7 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 
 
 ### 2. Mobile
-Estrutura de Visualização: Criar as versões das páginas principais focadas em telas pequenas.
-Componentes de Navegação: Desenvolver elementos específicos de mobile, como barras de navegação inferiores e botões de ação flutuantes.
-Adaptação de Formulários: Ajustar os campos de entrada de dados para que fiquem confortáveis de preencher em telas verticais.
-Primeiras Integrações: Garantir que as funções básicas (cliques e abertura de modais) já respondam corretamente ao comando de toque.
+- Estrutura de Visualização: Criar as versões das páginas principais focadas em telas pequenas.
+- Componentes de Navegação: Desenvolver elementos específicos de mobile, como barras de navegação inferiores e botões de ação flutuantes.
+- Adaptação de Formulários: Ajustar os campos de entrada de dados para que fiquem confortáveis de preencher em telas verticais.
+- Primeiras Integrações: Garantir que as funções básicas (cliques e abertura de modais) já respondam corretamente ao comando de toque.
