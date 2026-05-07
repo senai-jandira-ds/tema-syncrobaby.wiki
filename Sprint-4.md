@@ -1,10 +1,11 @@
-Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do front-end estático responsivo para as principais funcionalidades e parte do desenvolvimento da API.
+Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do front-end estático responsivo para as principais funcionalidades e início das telas no mobile.
 
 
 ## Cronograma de entregas -  Sprint 4
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
+> 13/05/2026 | Telas | Início do desenvolvimento das telas em mobile. |
 > 15/05/2026 | Mobile | Início do desenvolvimento das telas em mobile. |
 
 
