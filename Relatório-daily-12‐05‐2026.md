@@ -37,6 +37,20 @@ Nenhum no momento. Sigo conforme o cronograma planejado.
 ***
 
 
+## Luana Mariana
+### O que fiz:
+Prossegui o desenvolvimento das procedures, views e selects no banco de dados.
+
+### Próximos passos:
+Finalizar os scripts do banco de dados.
+
+### Impedimentos:
+Nenhum no momento. Sigo conforme o cronograma planejado.
+
+
+***
+
+
 ## Pedro Henrique
 ### O que fiz:
 Prossegui com o desenvolvimento da api.
