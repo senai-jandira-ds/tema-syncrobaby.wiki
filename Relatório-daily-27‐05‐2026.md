@@ -39,10 +39,10 @@ Nenhum no momento. Sigo conforme o cronograma planejado.
 
 ## Luana Mariana
 ### O que fiz:
-Prossegui o desenvolvimento das procedures, views e selects no banco de dados.
+Integração do front-end com o back-end.
 
 ### Próximos passos:
-Finalizar os scripts do banco de dados.
+Finalizar a integração.
 
 ### Impedimentos:
 Nenhum no momento. Sigo conforme o cronograma planejado.
@@ -52,10 +52,10 @@ Nenhum no momento. Sigo conforme o cronograma planejado.
 
 ## Pedro Henrique
 ### O que fiz:
-Prossegui com o desenvolvimento da api.
+Integração do front-end com o back-end.
 
 ### Próximos passos:
-Finalizar o desenvolvimento da api.
+Finalizar a integração.
 
 ### Impedimentos:
 Nenhum no momento. Sigo conforme o cronograma planejado.
