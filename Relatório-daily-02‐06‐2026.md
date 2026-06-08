@@ -46,30 +46,3 @@ Finalizar a integração.
 
 ### Impedimentos:
 Nenhum no momento. Sigo conforme o cronograma planejado.
-
-
-***
-
-## Pedro Henrique
-### O que fiz:
-Integração do front-end com o back-end.
-
-### Próximos passos:
-Finalizar a integração.
-
-### Impedimentos:
-Nenhum no momento. Sigo conforme o cronograma planejado.
-
-
-***
-
-
-## Rebeca Gomes
-### O que fiz:
-Prossegui o desenvolvimento das telas no mobile. 
-
-### Próximos passos:
-Finalizar as telas.
-
-### Impedimentos:
-Nenhum no momento. Sigo conforme o cronograma planejado.
