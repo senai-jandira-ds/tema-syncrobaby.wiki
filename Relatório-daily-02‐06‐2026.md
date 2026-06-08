@@ -46,3 +46,18 @@ Finalizar a integração.
 
 ### Impedimentos:
 Nenhum no momento. Sigo conforme o cronograma planejado.
+
+
+***
+
+## Pedro Henrique
+### O que fiz:
+Realizando uma prova.
+
+
+***
+
+
+## Rebeca Gomes
+### O que fiz:
+Realizando uma prova.
